@@ -1,0 +1,80 @@
+{
+  "HVIGOR_OHOS_PLUGIN": {
+    "MODULES": [
+      {
+        "MODULE_NAME": "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf",
+        "API_TYPE": "stageMode",
+        "INCLUDE_IN_BUILD": true,
+        "IS_COMMAND_LINE_ENTRY_MODULE": true,
+        "MODULE_TYPE": "entry",
+        "IS_INCREMENTAL_MODULE": true
+      }
+    ],
+    "NATIVE_COMPILER": "Default",
+    "IS_FULL_BUILD": false,
+    "BUILD_MODE": "debug",
+    "USE_NORMALIZED_OHMURL": true
+  },
+  "HVIGOR": {
+    "IS_INCREMENTAL": true,
+    "IS_DAEMON": true,
+    "IS_PARALLEL": true,
+    "IS_HVIGORFILE_TYPE_CHECK": false,
+    "TASK_TIME": {
+      "923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf": {
+        "CangjiePreBuild": 218980500,
+        "CreateModuleInfo": 1997700,
+        "GenerateMetadata": 4014200,
+        "ConfigureCmake": 612500,
+        "MergeProfile": 9018600,
+        "CreateBuildProfile": 2960900,
+        "PreCheckSyscap": 759600,
+        "GeneratePkgContextInfo": 17714400,
+        "GeneratePkgSdkInfo": 6306200,
+        "ProcessIntegratedHsp": 1793400,
+        "GenerateCangjieResource": 11872700,
+        "BuildNativeWithCmake": 1211900,
+        "MakePackInfo": 7063200,
+        "SyscapTransform": 3005000,
+        "ProcessProfile": 544705700,
+        "ProcessRouterMap": 7190500,
+        "ProcessShareConfig": 4053500,
+        "ProcessStartupConfig": 6080800,
+        "BuildNativeWithNinja": 1277200,
+        "ProcessResource": 15887600,
+        "GenerateLoaderJson": 36588700,
+        "CompileResource": 820709300,
+        "CompileArkTS": 11166000,
+        "BuildJS": 4566900,
+        "CompileCangjie": 29932913800,
+        "ProcessLibs": 20712400,
+        "MoveCangjieLibs": 9271300,
+        "ProcessCangjieLibs": 2317500,
+        "DoNativeStrip": 1650647800,
+        "AfterCompileCangjie": 3993600,
+        "CacheNativeLibs": 8721900,
+        "GeneratePkgModuleJson": 4308200,
+        "ProcessCompiledResources": 1777400,
+        "PackageHap": 686505600,
+        "PackingCheck": 11699500,
+        "SignHap": 3181300,
+        "CollectDebugSymbol": 1748400,
+        "assembleHap": 1421900
+      }
+    },
+    "APIS": [
+      "taskGraphResolved",
+      "buildFinished",
+      "nodesEvaluated",
+      "getCommandEntryTask",
+      "getProperty"
+    ],
+    "CONFIG_EXPERIMENT": {
+      "ENABLE_MODULE_SKIP": false,
+      "ENABLE_CPP_FUNCTION_LEVEL_INCREMENTAL": false
+    },
+    "CONFIG_PROPERTIES": {},
+    "BUILD_ID": "202605052244409050",
+    "TOTAL_TIME": 39342286100
+  }
+}

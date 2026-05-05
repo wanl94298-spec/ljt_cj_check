@@ -1,0 +1,44 @@
+{
+  "Modules": {
+    "entry": {
+      "deviceSysCap": {
+        "phone": [
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\phone-hmos.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\phone.json"
+        ],
+        "tablet": [
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\tablet-hmos.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\tablet.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\openharmony\\ets\\api\\device-define\\tablet.json"
+        ]
+      }
+    },
+    "entry_test": {
+      "deviceSysCap": {
+        "phone": [
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\phone-hmos.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\phone.json"
+        ],
+        "tablet": [
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\tablet-hmos.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\tablet.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\openharmony\\ets\\api\\device-define\\tablet.json"
+        ]
+      }
+    },
+    "entry_local_test": {
+      "deviceSysCap": {
+        "phone": [
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\phone-hmos.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\phone.json"
+        ],
+        "tablet": [
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\tablet-hmos.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\hms\\ets\\api\\device-define\\tablet.json",
+          "D:\\LJT\\STUDYYYY\\cangjie\\DevEco Studio\\sdk\\default\\openharmony\\ets\\api\\device-define\\tablet.json"
+        ]
+      }
+    }
+  },
+  "apiLevel": 23
+}
